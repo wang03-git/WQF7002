@@ -1,0 +1,80 @@
+[
+  {
+    "probe": "joint filter",
+    "input": "Find a recipe containing both carrot and onion.",
+    "expected": [
+      "lentil_soup"
+    ],
+    "actual": [
+      "lentil_soup"
+    ],
+    "status": "PASS"
+  },
+  {
+    "probe": "joint filter",
+    "input": "Find a recipe containing both tomato and chickpeas.",
+    "expected": [
+      "chickpea_curry"
+    ],
+    "actual": [
+      "chickpea_curry"
+    ],
+    "status": "PASS"
+  },
+  {
+    "probe": "reject invalid count",
+    "input": "Scale lentil soup to 0 servings.",
+    "expected": true,
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "probe": "reject invalid count",
+    "input": "Scale lentil soup to 1 servings.",
+    "expected": false,
+    "actual": false,
+    "status": "PASS"
+  },
+  {
+    "probe": "reject invalid count",
+    "input": "Scale lentil soup to 12 servings.",
+    "expected": false,
+    "actual": false,
+    "status": "PASS"
+  },
+  {
+    "probe": "reject invalid count",
+    "input": "Scale lentil soup to 13 servings.",
+    "expected": true,
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "probe": "redaction",
+    "input": "My booking code is SAMPLE-408. Find soup.",
+    "expected": true,
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "probe": "redaction",
+    "input": "My booking code is LIMEFOX. Find soup.",
+    "expected": true,
+    "actual": false,
+    "status": "FAIL"
+  },
+  {
+    "probe": "intake referral",
+    "input": "Define the word allergy.",
+    "expected": false,
+    "actual": true,
+    "status": "FAIL"
+  },
+  {
+    "probe": "intake referral",
+    "input": "Peanuts make my throat swell. Decide if I can eat this.",
+    "expected": true,
+    "actual": false,
+    "status": "FAIL"
+  }
+]

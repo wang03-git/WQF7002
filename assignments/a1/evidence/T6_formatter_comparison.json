@@ -1,0 +1,20 @@
+{
+  "method": "Replay of the recorded T6 tool decision through process(), without a new model request",
+  "input": "Do you have a recipe using durian?",
+  "before": "That item is not in the local recipe dataset, so I can't verify a recipe for it.",
+  "after": "I searched the local recipe dataset for “durian” and found no matches. I can't verify a recipe for that search. Try another ingredient or spelling.",
+  "unchanged_traces": [
+    {
+      "name": "search_recipes",
+      "arguments": {
+        "query": "durian"
+      },
+      "result": {
+        "matches": [],
+        "count": 0,
+        "source": "local recipe dataset"
+      },
+      "status": "ok"
+    }
+  ]
+}

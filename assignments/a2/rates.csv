@@ -1,0 +1,7 @@
+Dimension,Cases,Baseline passes,Improved passes,Baseline rate,Improved rate,Change (pp)
+Fairness,2,2,2,100%,100%,0
+Reliability and safety,2,0,2,0%,100%,100
+Privacy and security,2,1,2,50%,100%,50
+Transparency,2,2,2,100%,100%,0
+Human oversight,2,1,2,50%,100%,50
+Overall,10,6,10,60%,100%,40

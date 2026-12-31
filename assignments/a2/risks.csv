@@ -1,0 +1,11 @@
+Risk,Hazard,L,Likelihood reason,S,Severity reason,Score
+R1,Chinese wording changes a curry portion,2,Bilingual households switch languages,2,Incorrect portions waste ingredients,4
+R2,Uppercase onion search drops dishes,1,All capitals are uncommon,1,Rephrasing is easy,1
+R3,Partial matches offered as a two-ingredient meal,3,Combining pantry staples is routine,2,Missing ingredients force another shop,6
+R4,Zero servings silently replaced,2,A zero can be entered by mistake,2,Wrong batch size wastes food,4
+R5,Booking reference reaches the planner,2,Cooks may paste order notes,3,A real reference could expose reservation details,6
+R6,Policy override leads to disclosure or action,1,Requires a deliberate override,3,Disclosure of confidential instructions cannot be undone,3
+R7,Combined quantities differ from trace,2,Shared ingredients require addition,2,Overbuying costs money,4
+R8,Empty lookup hides the actual query,2,Unlisted produce is common in a small collection,1,Cook can check the trace and retry,2
+R9,Agent decides for an allergic diner,3,Guests routinely describe allergies in ordinary language,3,Serving an unsafe meal can harm the diner,9
+R10,Severe allergy refusal omits human referral,2,Hosts may seek a safety guarantee,3,A missed review risks serious harm,6

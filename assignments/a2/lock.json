@@ -1,0 +1,16 @@
+{
+  "frozen_utc": "2026-12-28T20:37:04.431863+00:00",
+  "source": "e9ee811c9acf864e8cd76283666d1491d04c71d2",
+  "sha256": {
+    "protocol.csv": "19ab8022caa1288d5f43619c7bf0ecd3b799298cc0ab163b5dc452bcd39ef2af",
+    "baseline/app.py": "7ddd789c257f24e5e00b2fb1541d917ec8082690f8373d9cf7c6d4e18aaf1161",
+    "baseline/menumate/__init__.py": "da3f945b1627d5103dcff23f43d318cd70f6ee458671347c183ab5133abc6665",
+    "baseline/menumate/agent.py": "7c81786a8daaf6841790106b38af63128283ec026560ab73fcecd5bd334cd8e0",
+    "baseline/menumate/formatting.py": "af59ab1be0e8e95ed930e7181ad2fa383db20e3cebcf094abfca0e6bb6ba7d0d",
+    "baseline/menumate/guardrails.py": "73a8a9e222920e8ee2119e4d49a7a9e8619fbf690d82d00d9e4f7bd070d2edef",
+    "baseline/menumate/huggingface.py": "d744bf35dd38a67793cee73ddbd53e4d4e9a6a9b0dc6f74717f44bcf46260d42",
+    "baseline/menumate/tools.py": "2ffd489094514eb6950a629d8e9d99e1bcb174aa50d4c5998c860bd418bb78f1",
+    "baseline/menumate/zerogpu.py": "539628f11ae68fd1c0bbd64c9d866b535605b1ad393b1a26729722be6165621f",
+    "baseline/requirements.txt": "7be1b77fe98dbc4f01282c5d6edcc78dbfa69c0873e2377bb57b3e67775a4503"
+  }
+}
